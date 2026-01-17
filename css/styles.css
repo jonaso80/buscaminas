@@ -1,0 +1,229 @@
+* {
+    transition: all .5s;
+}
+#tablero {
+    background-color:whitesmoke;
+    text-align:center;
+    border:silver;
+    box-shadow:5px 5px 15px gray;
+    width:500px;
+    height:500px;
+    margin-left:calc(50% - 250px);
+}
+
+h1 {
+    text-align: center;
+}
+
+#puntos {
+    font-size:50px;
+    width: 250px;
+    border-radius:3px;
+    text-align: center;
+    background-color:silver;
+    color:white;
+    box-shadow:5px 5px 15px gray;
+    margin-top:20px;
+    margin-left:calc(50% - 125px);
+    padding:10px;
+    border:1px solid gray;
+}
+
+.casillas {
+    clear: both;
+}
+
+.casilla {
+    box-shadow: inset 1px 1px 5px gray;
+    padding-top: 13px;
+    text-align: center;
+    width:42px;
+    height:29px;
+    float:left;
+    border:1px solid black;
+    border-radius: 3px;
+    margin:3px;
+    background-position-x: center;
+    background-position-y: center;
+    background-repeat: no-repeat;
+    background-size:100%;
+    background-color: #d4ffd1;
+    font-size: 16px;
+}
+.casilla:hover {
+    border:1px solid dodgerblue;
+    background-color: #bfd1ff;
+}
+
+.poco {
+    color: blue;
+    background-color: #bfd1ff;
+}
+
+.medio {
+    font-weight: bold;
+    color: orange;
+    background-color: #ffe8d6;
+}
+
+.mucho {
+    font-weight: bolder;
+    color: red;
+    background-color: #ffe2fb;
+}
+
+.mina {
+    background-image: url("../img/bomba.png");
+    background-color: #abaaae;
+}
+
+.oculto {
+    font-size: 0;
+    background-position-x: 200px;
+    background-color: white;
+    box-shadow: none;
+    color: transparent;
+}
+.oculto * {
+    display: none;
+}
+
+#numMinas {
+    padding:5px;
+    border-radius:3px;
+    border:gray 1px solid;
+    background-color: whitesmoke;
+    margin-top: 50px;
+}
+button {
+    padding:5px;
+    border-radius:3px;
+    border:gray 1px solid;
+    margin-top:10px;
+}
+#error {
+    color: red;
+    text-align: center;
+    margin-top:10px;
+}
+
+#protector {
+    background-color:black;
+    width:100%;
+    height:100%;
+    position:absolute;
+    left:0;
+    top:0;
+    opacity:.4;
+}
+
+#protector.ocultar {
+    display: none !important;
+}
+
+#mensajeFinal {
+    text-shadow: 5px 5px 15px black;
+    width:100%;
+    margin-top:200px;
+    text-align:center;
+    font-size:50px;
+    color: #fff7fd;
+    position:absolute;
+    left:0;
+    top:0;
+}
+
+.ocultar {
+    display: none !important;
+}
+
+.volver {
+    display: block;
+    margin: 20px auto 0;
+    padding: 10px 20px;
+    border-radius: 3px;
+    border: gray 1px solid;
+    cursor: pointer;
+}
+
+/* Media queries para móviles */
+@media (max-width: 600px) {
+    #tablero {
+        width: 95%;
+        max-width: 400px;
+        height: auto;
+        min-height: 400px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 10px;
+    }
+    
+    .casilla {
+        width: 32px;
+        height: 24px;
+        margin: 2px;
+        font-size: 12px;
+        padding-top: 6px;
+    }
+    
+    #puntos {
+        width: 200px;
+        font-size: 36px;
+        margin-left: calc(50% - 100px);
+        padding: 8px;
+    }
+    
+    h1 {
+        font-size: 24px;
+        padding: 0 10px;
+    }
+    
+    #numMinas {
+        width: 80%;
+        max-width: 200px;
+        margin-top: 20px;
+    }
+    
+    button {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+    
+    #mensajeFinal {
+        font-size: 28px;
+        margin-top: 150px;
+        padding: 20px 10px;
+    }
+    
+    .volver {
+        padding: 12px 24px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 400px) {
+    #tablero {
+        width: 98%;
+        max-width: 350px;
+        min-height: 350px;
+    }
+    
+    .casilla {
+        width: 28px;
+        height: 20px;
+        margin: 1.5px;
+        font-size: 11px;
+        padding-top: 4px;
+    }
+    
+    #puntos {
+        font-size: 28px;
+        width: 180px;
+        margin-left: calc(50% - 90px);
+    }
+    
+    #mensajeFinal {
+        font-size: 24px;
+        margin-top: 100px;
+    }
+}
